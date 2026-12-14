@@ -1,0 +1,30 @@
+[     20656] [    DumpServer]                21456/ DumpServer is active and waiting.
+[     20656] [         FiveM]             MainThrd/ --- BEGIN LOGGING AT Thu Dec 10 16:52:57 2026 ---
+[     21390] [         FiveM]             MainThrd/ hello from "C:\Users\Kevin Gandhi\AppData\Local\FiveM\FiveM.exe" fivem://connect/5m43x6?pure_1
+[     21421] [         FiveM]             MainThrd/ Got ros:legit process - pid 6640
+[     21484] [   ROSLauncher]             MainThrd/ hello from "C:\Users\Kevin Gandhi\AppData\Local\FiveM\FiveM.app\data\cache\subprocess\FiveM_ROSLauncher" ros:legit --parent_pid=28376 "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -noRecogniser
+[     21531] [   ROSLauncher]             MainThrd/ legit! "C:\Users\Kevin Gandhi\AppData\Local\FiveM\FiveM.app\data\cache\subprocess\FiveM_ROSLauncher" ros:legit --parent_pid=28376 "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -noRecogniser
+[     21531] [   ROSLauncher]             MainThrd/ GameInstallInfo: 0 11 3
+[     21531] [   ROSLauncher]             MainThrd/ InitROS: Epic
+[     22546] [   ROSLauncher]             MainThrd/ Launcher Status: Searching for the Rockstar Games Launcher
+[     22546] [   ROSLauncher]             MainThrd/ Looking for proc: "D:\\ROCKSTAR\\Launcher.exe"
+[     22546] [   ROSLauncher]             MainThrd/ Launcher Status: Initializing the Rockstar Games Launcher
+[     22687] [   ROSLauncher]             MainThrd/ Launcher Status: Waiting on the Rockstar Games Launcher
+[     22687] [   ROSLauncher]             MainThrd/ Found launcher!
+[     22687] [   ROSLauncher]             MainThrd/ Launcher Status: Waiting on the Rockstar Games Launcher
+[     22687] [   ROSLauncher]             MainThrd/ Checking if it has socialclub.dll! Active? 1
+[     37953] [   ROSLauncher]             MainThrd/ Launcher Status: Checking for Rockstar Games Update Services
+[     42953] [   ROSLauncher]             MainThrd/ Launcher Status: Searching for the Rockstar Games Launcher
+[     42953] [   ROSLauncher]             MainThrd/ Looking for proc: "D:\\ROCKSTAR\\Launcher.exe"
+[     42953] [   ROSLauncher]             MainThrd/ Launcher Status: Waiting on the Rockstar Games Launcher
+[     42953] [   ROSLauncher]             MainThrd/ Found launcher!
+[     42953] [   ROSLauncher]             MainThrd/ Launcher Status: Waiting on the Rockstar Games Launcher
+[     42953] [   ROSLauncher]             MainThrd/ Checking if it has socialclub.dll! Active? 1
+[     51218] [   ROSLauncher]             MainThrd/ MTL says it's signed in
+[     51218] [   ROSLauncher]             MainThrd/ Account id 296704347
+[     51546] [         FiveM]             MainThrd/ Got ros:launcher process - pid 31180
+[     51546] [         FiveM]                31188/ Error: This application should be launched directly from the shell or a web browser.
+[     51921] [   ROSLauncher]             MainThrd/ hello from "C:\Users\Kevin Gandhi\AppData\Local\FiveM\FiveM.app\data\cache\subprocess\FiveM_ROSLauncher" ros:launcher --parent_pid=28376 "C:\Program Files\Rockstar Games\Launcher\Launcher.exe" -noRecogniser
+[     51937] [    DumpServer]                31208/ Process crash captured. Crash dialog content:
+[     51937] [    DumpServer]                31208/ This application should be launched directly from the shell or a web browser.
+[     51937] [    DumpServer]                31208/  
